@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/vigneshkumar-r-ai.github.io/shoppingcartlive/static/css/main.3b71cc2a.css",
-    "main.js": "/vigneshkumar-r-ai.github.io/shoppingcartlive/static/js/main.45151fab.js",
-    "static/js/453.eaf46b5d.chunk.js": "/vigneshkumar-r-ai.github.io/shoppingcartlive/static/js/453.eaf46b5d.chunk.js",
-    "static/media/Apple.jpg": "/vigneshkumar-r-ai.github.io/shoppingcartlive/static/media/Apple.968e55be9c9e6a5eceb3.jpg",
-    "index.html": "/vigneshkumar-r-ai.github.io/shoppingcartlive/index.html",
-    "main.3b71cc2a.css.map": "/vigneshkumar-r-ai.github.io/shoppingcartlive/static/css/main.3b71cc2a.css.map",
-    "main.45151fab.js.map": "/vigneshkumar-r-ai.github.io/shoppingcartlive/static/js/main.45151fab.js.map",
-    "453.eaf46b5d.chunk.js.map": "/vigneshkumar-r-ai.github.io/shoppingcartlive/static/js/453.eaf46b5d.chunk.js.map"
+    "main.css": "/shoppingcartlive/static/css/main.3b71cc2a.css",
+    "main.js": "/shoppingcartlive/static/js/main.921bf80a.js",
+    "static/js/453.eaf46b5d.chunk.js": "/shoppingcartlive/static/js/453.eaf46b5d.chunk.js",
+    "static/media/Apple.jpg": "/shoppingcartlive/static/media/Apple.968e55be9c9e6a5eceb3.jpg",
+    "index.html": "/shoppingcartlive/index.html",
+    "main.3b71cc2a.css.map": "/shoppingcartlive/static/css/main.3b71cc2a.css.map",
+    "main.921bf80a.js.map": "/shoppingcartlive/static/js/main.921bf80a.js.map",
+    "453.eaf46b5d.chunk.js.map": "/shoppingcartlive/static/js/453.eaf46b5d.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.3b71cc2a.css",
-    "static/js/main.45151fab.js"
+    "static/js/main.921bf80a.js"
   ]
 }
